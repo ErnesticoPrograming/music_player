@@ -1,5 +1,7 @@
 # 🎵 Neon Music Player (AIMP3 Style)
 
+**Versión:** 1.0.0
+
 Un reproductor de música moderno inspirado en el diseño clásico de AIMP3, desarrollado con **Python** y **PyQt6**. Combina una interfaz oscura con acentos neón, un ecualizador animado, y una lista de reproducción funcional para una experiencia visual y auditiva envolvente.
 
 ![screenshot](assets/cover.png)
