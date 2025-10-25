@@ -1,0 +1,34 @@
+QMainWindow {
+    background-color: #121212;
+    color: #FF00AA;
+    font-family: 'Montserrat';
+}
+
+QLabel {
+    color: #FF00AA;
+}
+
+QPushButton {
+    color: #FF00AA;
+    border: none;
+}
+
+QSlider::groove:horizontal {
+    height: 6px;
+    background: #333;
+    border-radius: 3px;
+}
+
+QSlider::handle:horizontal {
+    background: #FF00AA;
+    border: none;
+    width: 12px;
+    margin: -4px 0;
+    border-radius: 6px;
+}
+
+QListWidget {
+    background-color: #1A1A1A;
+    color: #FF00AA;
+    font-size: 13px;
+}
